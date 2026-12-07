@@ -1,2 +1,2 @@
-# xianni-survivor
-Xianni Survivor web game
+# 修仙 Survivor
+修仙 Survivor web game
